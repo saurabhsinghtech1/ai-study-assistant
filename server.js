@@ -6,7 +6,7 @@ const express = require("express");
 const { GoogleGenAI } = require("@google/genai");
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // Gemini AI connection
 const ai = new GoogleGenAI({
