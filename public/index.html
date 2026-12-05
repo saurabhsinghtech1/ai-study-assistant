@@ -1,0 +1,44 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>AI Study Assistant</h1>
+
+        <p>Your Personal AI Learning Partner</p>
+        <div class="subject-selection">
+    <label for="subject">Choose Subject:</label>
+
+    <select id="subject">
+        <option value="General">Select Subject</option>
+        <option value="Java">Java</option>
+        <option value="Python">Python</option>
+        <option value="C Programming">C Programming</option>
+        <option value="Data Structures">Data Structures</option>
+        <option value="Mathematics">Mathematics</option>
+        <option value="Other">Other</option>
+    </select>
+</div>
+
+        <div class="chat-box">
+            <input type="text" placeholder="Ask anything about your studies...">
+
+            <button>Ask AI</button>
+        <div id="answer"></div>
+
+        <div id="chat-history"></div>
+
+        <button id="clear-chat">Clear Chat</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

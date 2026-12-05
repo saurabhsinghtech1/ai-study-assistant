@@ -1,0 +1,216 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #312e81, #1e1b4b);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 700px;
+    padding: 35px;
+    background: rgba(30, 41, 59, 0.85);
+    border: 1px solid #475569;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+    color: #c4b5fd;
+    font-size: 40px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    text-shadow: 0 0 15px rgba(167, 139, 250, 0.4);
+}
+p {
+    color: #cbd5e1;
+    font-size: 18px;
+    margin-bottom: 35px;
+    letter-spacing: 0.5px;
+}
+.chat-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 17px;
+    border-radius: 12px;
+    border: 1px solid #64748b;
+    background: #0f172a;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 10px rgba(167, 139, 250, 0.3);
+}
+
+button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #7c3aed, #4f46e5);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    flex-shrink: 0;
+    align-self: flex-start;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(124, 58, 237, 0.4);
+}
+
+#answer {
+    width: 100%;
+    flex-basis: 100%;
+    margin-top: 15px;
+    padding: 18px;
+    background: #1e293b;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    color: white;
+    text-align: left;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+.chat-item {
+    margin-top: 20px;
+    padding: 20px;
+    background: rgba(30, 41, 59, 0.9);
+    border: 1px solid #475569;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.user-message {
+    background: linear-gradient(135deg, #4338ca, #312e81);
+    color: white;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+.ai-message {
+    background: #1e293b;
+    color: #e2e8f0;
+    padding: 16px;
+    border-radius: 12px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    border: 1px solid #475569;
+}
+#clear-chat {
+    margin-top: 20px;
+    background: linear-gradient(135deg, #dc2626, #991b1b);
+}
+
+#clear-chat:hover {
+    box-shadow: 0 5px 15px rgba(220, 38, 38, 0.3);
+}.subject-selection {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.subject-selection label {
+    display: block;
+    margin-bottom: 10px;
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+.subject-selection select {
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #64748b;
+    background: #0f172a;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.subject-selection select:focus {
+    border-color: #a78bfa;
+}#answer {
+    color: #a78bfa;
+    font-style: italic;
+}@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .chat-box {
+        flex-direction: column;
+    }
+
+    input,
+    button {
+        width: 100%;
+    }
+}.copy-button {
+    margin-top: 10px;
+    padding: 10px 18px;
+    background: #059669;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.copy-button:hover {
+    background: #047857;
+}.chat-item {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}#answer:empty {
+    display: none;
+}
